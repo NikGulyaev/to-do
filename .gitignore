@@ -1,0 +1,3 @@
+.venv/
+db.sqite3
+__pycache__/
